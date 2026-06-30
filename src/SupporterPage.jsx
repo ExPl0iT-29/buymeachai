@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import QRCode from 'qrcode';
+import QRCode from 'qrcode/lib/browser';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Github, Twitter, Globe, Linkedin,
@@ -58,6 +58,7 @@ export default function SupporterPage({ dark, toggleDark }) {
 
   // Derived amount based on preset selection or custom input (always in USD internally)
   const displayAmountUSD = parseFloat(isCustomMode ? custom : selected) || 0;
+  const amtPrimary = Math.round(displayAmountUSD * exchangeRate);
 
   // Lifecycle: Detect return from external payment gateways (e.g. Dodo) and device type
   useEffect(() => {
@@ -156,7 +157,6 @@ export default function SupporterPage({ dark, toggleDark }) {
     setShowUPIQR(true);
   };
 
-  const amtPrimary = Math.round(displayAmountUSD * exchangeRate);
 
   /**
    * Locale-aware currency formatting

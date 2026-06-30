@@ -4,12 +4,12 @@
  */
 export default {
   // --- Profile Identity ---
-  name: "Your Name",
+  name: "Tushar Satpute",
   avatar: "/avatar.png",
-  bio: "Your short bio here ☕",
+  bio: "Building open-source tools and web apps ☕",
 
   // Public narrative and mission statement
-  story: "Tell your story here. Why do you build? What are you working on? What does support mean to you?",
+  story: "I build open-source tools, design web interfaces, and write about software development. Your support helps me stay independent and keep building free tools for the community.",
 
   // Showcase gallery (empty [] to hide)
   images: [],
@@ -17,19 +17,49 @@ export default {
   // Featured projects list
   projects: [
     {
-      name: "Your Project",
-      description: "A short description of what you built.",
-      link: "https://github.com/yourusername/your-project",
+      name: "Buy Me a Chai",
+      description: "A self-hostable, gateway-agnostic supporter page for Indian developers.",
+      link: "https://github.com/ExPl0iT-29/buymeachai",
+      image: ""
+    },
+    {
+      name: "deslop",
+      description: "Audit and clean AI-generated marketing copy, buzzwords, and slop from codebases.",
+      link: "https://github.com/ExPl0iT-29/deslop",
+      image: ""
+    },
+    {
+      name: "take-a-test",
+      description: "An interactive application for taking and managing assessments.",
+      link: "https://github.com/ExPl0iT-29/take-a-test",
+      image: ""
+    },
+    {
+      name: "learn-vim",
+      description: "An interactive platform to learn and master Vim keybindings and motions.",
+      link: "https://github.com/ExPl0iT-29/learn-vim",
+      image: ""
+    },
+    {
+      name: "idea-dumpster",
+      description: "A digital canvas to quickly dump, organize, and filter raw thoughts and project drafts.",
+      link: "https://github.com/ExPl0iT-29/idea-dumpster",
+      image: ""
+    },
+    {
+      name: "cooper-protocol",
+      description: "A secure implementation of the Cooper cryptographic protocol.",
+      link: "https://github.com/ExPl0iT-29/cooper-protocol",
       image: ""
     }
   ],
 
   // Social handles (keys match Lucide icons)
   socials: {
-    github: "yourusername",
-    twitter: "yourhandle",
-    linkedin: "yourprofile",
-    website: "https://yoursite.com",
+    github: "ExPl0iT-29",
+    twitter: "expl00it_",
+    linkedin: "tushar-satpute29",
+    website: "https://explooit.is-a.dev/",
   },
 
   // --- Payment Infrastructure ---
@@ -50,8 +80,8 @@ export default {
   // UPI Direct
   upi: {
     enabled: true,
-    id: "yourname@upi",
-    name: "Your Name",
+    id: "tusharsatpute@upi",
+    name: "Tushar Satpute",
   },
 
   // Dual-Currency Logic
