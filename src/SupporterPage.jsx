@@ -295,7 +295,7 @@ export default function SupporterPage({ dark, toggleDark }) {
         </div>
 
         {/* Right Column: CTA / Sticky Support Card */}
-        <div className="lg:col-span-5 lg:sticky lg:top-24">
+        <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-6">
           <motion.div
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -343,6 +343,13 @@ export default function SupporterPage({ dark, toggleDark }) {
               </div>
             </div>
           </motion.div>
+
+          {/* Product Hunt Embed */}
+          <div className="flex justify-center pt-2">
+            <a href="https://www.producthunt.com/products/buy-me-a-chai-2?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-buy-me-a-chai-2" target="_blank" rel="noopener noreferrer">
+              <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1184338&theme=light&t=1782803051791" alt="Buy Me a Chai - A self-hostable, zero-fee tip jar for Indian devs | Product Hunt" style={{ width: '250px', height: '54px' }} width="250" height="54" />
+            </a>
+          </div>
         </div>
 
       </main>
