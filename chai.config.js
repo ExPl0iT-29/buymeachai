@@ -39,7 +39,7 @@ export default {
    * IMPORTANT: Use PUBLIC Keys only.
    * This file is visible to everyone once deployed.
    */
-  gatewayKey: "rzp_test_T7U9DR6fgnbnlT",
+  gatewayKey: "rzp_test_XXXXXXXXXXXX",
 
   // Required ONLY if gateway is "manual-links"
   paymentLinks: {
